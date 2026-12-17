@@ -1,0 +1,10 @@
+{
+  "client_id": "https://ren-diao.github.io/2mw2lt-dingtalk-spike-client/client.json",
+  "client_name": "2mw2lt DingTalk relay (spike)",
+  "client_uri": "https://ren-diao.github.io/2mw2lt-dingtalk-spike-client/",
+  "redirect_uris": ["http://127.0.0.1:18799/callback"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "rooms offline_access"
+}
